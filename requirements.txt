@@ -1,0 +1,6 @@
+openai
+pyarrow
+pillow
+numpy
+matplotlib
+huggingface_hub
